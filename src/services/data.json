@@ -1,0 +1,141 @@
+{
+  "boards": [
+    {
+      "name": "Platform Launch",
+      "id": "c9c9e9a1-c780-42e4-bb0d-cddc2b7f4d2f",
+      "columns": [
+        {
+          "name": "Todo",
+          "id": "978e4d2d-fe2d-4ac2-a963-a82a48daaefc",
+          "tasks": [
+            {
+              "id": "c9e94eb1-db5f-4d13-ace5-e7129cfbb822",
+              "title": "Build UI for onboarding flow",
+              "description": "",
+              "status": "Todo",
+              "subtasks": [
+                {
+                  "title": "Sign up page",
+                  "isCompleted": true,
+                  "id": "dd1b0af5-99e8-4ff1-a4ec-93aacd67d290"
+                },
+                {
+                  "title": "Sign in page",
+                  "isCompleted": false,
+                  "id": "f3e58af8-4587-462c-812c-88a47db722ee"
+                },
+                {
+                  "title": "Welcome page",
+                  "isCompleted": false,
+                  "id": "30ac009c-ead4-4123-a139-5170854ca96c"
+                }
+              ]
+            },
+            {
+              "id": "cc817e08-b0a9-435a-8273-4c50cecd9088",
+              "title": "Build UI for search",
+              "description": "",
+              "status": "Todo",
+              "subtasks": [
+                {
+                  "title": "Search page",
+                  "isCompleted": false,
+                  "id": "999951ee-41ca-4e59-9d51-8522a7f2aa8f"
+                }
+              ]
+            },
+            {
+              "id": "35272391-7a4b-48b5-9f37-7200a47dca5e",
+              "title": "Build settings UI",
+              "description": "",
+              "status": "Todo",
+              "subtasks": [
+                {
+                  "title": "Account page",
+                  "isCompleted": false,
+                  "id": "e623b26d-5fd0-4aac-b161-6269c5f8478b"
+                },
+                {
+                  "title": "Billing page",
+                  "isCompleted": false,
+                  "id": "6c06c490-fc6e-4b7e-bb0c-0694ae0eda61"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Doing",
+          "tasks": [
+            {
+              "id": "eea89ba8-2760-40bc-8497-e6f2e009a904",
+              "title": "Design settings and search pages",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                {
+                  "title": "Settings - Account page",
+                  "isCompleted": true,
+                  "id": "d34792e1-9720-4876-a7d7-af57bf8c828b"
+                },
+                {
+                  "title": "Settings - Billing page",
+                  "isCompleted": true,
+                  "id": "5579793e-69b8-44b6-8347-5239253aae27"
+                },
+                {
+                  "title": "Search page",
+                  "isCompleted": false,
+                  "id": "5f89324b-d544-4757-9a88-0af4bc172f31"
+                }
+              ]
+            },
+            {
+              "id": "1b05efa2-ddbc-4c69-9208-8e142184a92f",
+              "title": "Add account management endpoints",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                {
+                  "title": "Upgrade plan",
+                  "isCompleted": true,
+                  "id": "d138ccd7-f841-4284-b9a3-de62a33ae44b"
+                },
+                {
+                  "title": "Cancel plan",
+                  "isCompleted": true,
+                  "id": "ab123b0b-e053-4572-9de5-e0c3bfd039ea"
+                },
+                {
+                  "title": "Update payment method",
+                  "isCompleted": false,
+                  "id": "239ef14f-3edf-4ff6-97ec-ed269b3bc6db"
+                }
+              ]
+            }
+          ],
+          "id": "008304ce-cd00-4fb7-8ee3-36b23730b089"
+        },
+        {
+          "name": "Done",
+          "id": "6722d5f4-c9e6-4b5a-a865-e7395a6056d3",
+          "tasks": [
+            {
+              "id": "1d768f64-04e0-4c2e-a774-d52c251b0ceb",
+              "title": "Conduct 5 wireframe tests",
+              "description": "Ensure the layout continues to make sense and we have strong buy-in from potential users.",
+              "status": "Done",
+              "subtasks": [
+                {
+                  "title": "Complete 5 wireframe prototype tests",
+                  "isCompleted": true,
+                  "id": "34c74c2a-f224-4310-9628-68fdc57daf6d"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

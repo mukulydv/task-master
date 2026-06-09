@@ -1,0 +1,273 @@
+@import './core/reset';
+@import './core/animations';
+@import './core/mixins';
+@import './core/variables';
+
+.main-header {
+    padding: 1.25rem 1rem;
+    background-color: $color-white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+
+    @include tablet {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &-container-logo {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        @include tablet {
+            align-items: flex-end;
+        }
+
+        &-svg {
+            &:hover {
+                cursor: pointer;
+            }
+        }
+
+        &-kanban {
+            display: none;
+
+            @include tablet {
+                display: block;
+            }
+
+            &:hover {
+                cursor: pointer;
+            }
+        }
+
+        &-container {
+            display: flex;
+            gap: 0.5rem;
+
+            &:hover {
+                cursor: pointer;
+            }
+
+            &-title {
+                font-size: 1.125rem;
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+
+            &-button-down {
+                font-size: 0.8rem;
+            }
+        }
+    }
+
+    &-container-buttons {
+        display: flex;
+        gap: 1rem;
+
+        &-button-plus {
+            width: 3rem;
+            height: 2rem;
+            background-color: $color-main-purple;
+            opacity: 0.5;
+            color: $color-white;
+            border-radius: 1.5rem;
+            font-size: 0;
+
+            @include tablet {
+                font-size: 0.9375rem;
+                width: 10.25rem;
+                height: 2.5rem;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 0.25rem;
+            }
+
+            &:hover {
+                opacity: 1;
+                transition-duration: 0.3s;
+            }
+
+            .fa-plus {
+                font-size: 1rem;
+            }
+        }
+
+        &-button-more {
+            font-size: 1.1rem;
+            width: 2rem;
+        }
+
+        .not-clickable {
+            cursor: auto;
+            opacity: 0.5;
+        }
+    }
+
+    .more-options-board-container {
+        position: absolute;
+        top: 6.5%;
+        left: 55%;
+        width: 40%;
+        box-shadow: 0 0.25rem 0.375rem #364e7e4a;
+        padding: 0.5rem;
+        background-color: $color-white;
+        font-weight: 500;
+        font-size: 0.875rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 0.8rem;
+
+        @include tablet {
+            max-width: 20%;
+            top: 3rem;
+            left: 60%;
+        }
+
+        @include desktop {
+            max-width: 20%;
+            left: 75%;
+        }
+
+        &-edit-button, &-delete-button, &-add-button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+
+            &-icon {
+                font-size: 1rem;
+            }
+        }
+    }
+}
+
+.container-delete {
+    position: relative;
+    background-color: $color-white;
+    margin: auto;
+    margin-top: 10%;
+    width: 85%;
+    padding: 1.5rem;
+    border-radius: 0.375rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 30rem;
+
+    &-title {
+        font-size: 1.125rem;
+        color: $color-red;
+    }
+
+    &-content {
+        color: #828FA3;
+        font-weight: 500;
+        font-size: 0.8125rem;
+        line-height: 1.4375rem;
+    }
+
+    &-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+        @include tablet {
+            flex-direction: row;
+        }
+
+        &-main-button {
+            background-color: $color-red;
+            padding: 0.5rem 0;
+            color: #FFFFFF;
+            font-size: 0.8125rem;
+            border-radius: 1.25rem;
+            height: 2.5rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            border: none;
+        }
+    
+        &-second-button {
+            background-color: rgba(99, 95, 199, 0.2);
+            padding: 0.5rem 0;
+            color: #635fc7;
+            font-size: 0.8125rem;
+            border-radius: 1.25rem;
+            height: 2.5rem;
+        }
+
+        &-main-button, &-second-button {
+            width: 100%;
+
+            @include tablet {
+                width: 50%;
+            }
+        }
+    }
+}
+
+.modal-select-board {
+    position: relative;
+    background-color: #FFFFFF;
+    margin: auto;
+    margin-top: 10%;
+    width: 85%;
+    padding: 1.5rem 0 1.5rem 0;
+    border-radius: 0.375rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    color: $color-medium-grey;
+
+    @include tablet {
+        max-width: 24.875rem;
+        margin-top: 3.5rem;
+        margin-left: 21.3rem;
+    }
+
+    &-title {
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 2.4px;
+        padding-left: 1.5rem;
+    }
+
+    &-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        &-button, &-button-create {
+            display: flex;
+            gap: 0.75rem;
+            padding: 0.875rem 3rem 0.875rem 1.5rem;
+            font-size: 0.9375rem;
+
+            &:hover {
+                color: $color-black;
+            }
+        }
+
+        &-button-create {
+            color: $color-main-purple;
+        }
+
+        .selected {
+            background-color: $color-main-purple;
+            color: $color-white;
+            border-top-right-radius: 100px;
+            border-bottom-right-radius: 100px;
+            padding: 0.875rem 3rem 0.875rem 1.5rem;
+            display: flex;
+            gap: 0.75rem;
+        }
+    }
+}

@@ -1,0 +1,30 @@
+@function rem($pixels) {
+    @return ($pixels / $defaultFontSize * 1rem);
+}
+
+@mixin tablet() {
+    @media all and (min-width: $breakpoint-tablet) {
+        @content;
+    }
+}
+
+@mixin desktop() {
+    @media all and (min-width: $breakpoint-desktop) {
+        @content;
+    }
+}
+
+@mixin label() {
+    color: #828FA3;
+    font-size: 0.75rem;
+}
+
+@mixin border() {
+    border: solid 1px $color-lines-light-mode;
+    padding: 0.5rem 1rem;
+    min-height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    border-radius: 0.25rem;
+}
